@@ -12,7 +12,7 @@ require (
 	github.com/spf13/viper v1.21.0
 	github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/common v1.3.228
 	github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/cvm v1.3.213
-	github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/dnspod v1.3.222
+	github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/dnspod v1.3.225
 )
 
 require (
